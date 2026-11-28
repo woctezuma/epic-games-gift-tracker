@@ -24,6 +24,14 @@ jobs:
       run: |
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
+    - name: Install linter
+      run: |
+        pip install ruff==0.17.6
+
+    - name: Lint
+      run: |
+        ruff check .
+
     - name: Syntax check
       run: |
         python -m compileall -q src update.py prepare_webhooks.py

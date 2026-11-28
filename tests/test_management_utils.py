@@ -1,5 +1,5 @@
-from datetime import timedelta
 import unittest
+from datetime import timedelta
 
 from src.management_utils import smart_merge_of_gifts
 from src.time_utils import THRESHOLD_IN_SECONDS, get_time_now

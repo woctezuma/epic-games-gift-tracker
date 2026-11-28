@@ -1,5 +1,5 @@
-from src.formatting_utils import concatenate_values, concatenate_items
-from src.parse_gift import parse_meta_data, parse_key_images, parse_custom_attributes
+from src.formatting_utils import concatenate_items, concatenate_values
+from src.parse_gift import parse_custom_attributes, parse_key_images, parse_meta_data
 from src.webhook_utils import to_discord_header
 
 
