@@ -22,6 +22,13 @@ python update.py
 
 Alternatively, schedule `update.bat` for frequent runs around the time of the reveal.
 
+## Tests
+
+Run:
+```bash
+python -m unittest discover -s tests -v
+```
+
 ## References
 
 - [`woctezuma/egs-15DaysofGames`][egs-15DaysofGames]
