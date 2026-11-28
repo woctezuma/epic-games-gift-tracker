@@ -1,5 +1,5 @@
 from src.comparison_utils import is_among_gifts
-from src.time_utils import is_a_reliable_gift, copy_timestamps
+from src.time_utils import copy_timestamps, is_a_reliable_gift
 
 
 def smart_merge_of_gifts(gifts, previous_gifts):
