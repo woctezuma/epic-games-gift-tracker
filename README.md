@@ -29,6 +29,14 @@ Run:
 python -m unittest discover -s tests -v
 ```
 
+## Lint
+
+Run:
+```bash
+pip install ruff
+ruff check .
+```
+
 ## References
 
 - [`woctezuma/egs-15DaysofGames`][egs-15DaysofGames]

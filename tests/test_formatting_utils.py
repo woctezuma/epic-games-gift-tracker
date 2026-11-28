@@ -1,6 +1,10 @@
 import unittest
 
-from src.formatting_utils import concatenate_items, concatenate_lines, concatenate_values
+from src.formatting_utils import (
+    concatenate_items,
+    concatenate_lines,
+    concatenate_values,
+)
 
 
 class TestConcatenateLines(unittest.TestCase):

@@ -1,5 +1,5 @@
-from datetime import timedelta
 import unittest
+from datetime import timedelta
 
 from src.time_utils import (
     THRESHOLD_IN_SECONDS,
