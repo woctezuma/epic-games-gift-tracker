@@ -32,14 +32,14 @@
       },
       {
         "key": "com.epicgames.app.productSlug",
-        "value": "skull-and-bones--deluxe-edition"
+        "value": "my-time-at-sandrock"
       }
     ],
-    "description": "Skull and Bones Deluxe Edition",
+    "description": "My Time at Sandrock",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-11T04:36:43.468966+00:00",
-    "id": "641526672f1141f68b0c0d2ae293e523",
+    "firstSeenDate": "2026-12-17T16:48:58.221134+00:00",
+    "id": "b5d4165634b946f2a40e5162a7b6288f",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -50,15 +50,15 @@
     "keyImages": [
       {
         "type": "OfferImageTall",
-        "url": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_StorePortrait_1200x1600_1200x1600-a4d44d021eb64dff871dc2cdb10c390a"
+        "url": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S2_1200x1600-2b9676663f5d2becfd7e343c719e454a"
       },
       {
         "type": "OfferImageWide",
-        "url": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9"
+        "url": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5"
       },
       {
         "type": "DieselStoreFrontWide",
-        "url": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9"
+        "url": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5"
       },
       {
         "type": "VaultClosed",
@@ -91,7 +91,7 @@
         "voucherDiscount": 0
       }
     },
-    "productSlug": "skull-and-bones--deluxe-edition",
+    "productSlug": "my-time-at-sandrock",
     "promotions": {
       "promotionalOffers": [
         {
@@ -101,8 +101,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-17T16:00:00.000Z",
-              "startDate": "2026-12-10T16:00:00.000Z"
+              "endDate": "2026-12-18T16:00:00.000Z",
+              "startDate": "2026-12-17T16:00:00.000Z"
             }
           ]
         }
@@ -115,10 +115,10 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Skull and Bones Deluxe Edition",
+    "title": "My Time at Sandrock",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame1-2026",
-    "viewableDate": "2026-12-03T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame2-2026",
+    "viewableDate": "2026-12-10T15:15:00.000Z"
   },
   {
     "catalogNs": {
@@ -156,11 +156,11 @@
         "value": "[]"
       }
     ],
-    "description": "Mystery Game 2 - Holiday Sale 2026",
+    "description": "Mystery Game 3 - Holiday Sale 2026",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-11T04:36:43.468966+00:00",
-    "id": "b5d4165634b946f2a40e5162a7b6288f",
+    "firstSeenDate": "2026-12-17T16:48:58.221134+00:00",
+    "id": "7b086ec5e2da42aa95a0197c4bea79e2",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -223,8 +223,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-18T16:00:00.000Z",
-              "startDate": "2026-12-17T16:00:00.000Z"
+              "endDate": "2026-12-19T16:00:00.000Z",
+              "startDate": "2026-12-18T16:00:00.000Z"
             }
           ]
         }
@@ -236,9 +236,9 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Mystery Game 2 - Holiday Sale 2026",
+    "title": "Mystery Game 3 - Holiday Sale 2026",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame2-2026",
-    "viewableDate": "2026-12-10T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame3-2026",
+    "viewableDate": "2026-12-17T15:15:00.000Z"
   }
 ]
