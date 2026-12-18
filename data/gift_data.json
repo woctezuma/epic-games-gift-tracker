@@ -32,14 +32,14 @@
       },
       {
         "key": "com.epicgames.app.productSlug",
-        "value": "my-time-at-sandrock"
+        "value": "plateup-a99631"
       }
     ],
-    "description": "My Time at Sandrock",
+    "description": "PlateUp!",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-17T16:48:58.221134+00:00",
-    "id": "b5d4165634b946f2a40e5162a7b6288f",
+    "firstSeenDate": "2026-12-18T17:26:25.684088+00:00",
+    "id": "7b086ec5e2da42aa95a0197c4bea79e2",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -50,15 +50,15 @@
     "keyImages": [
       {
         "type": "OfferImageTall",
-        "url": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S2_1200x1600-2b9676663f5d2becfd7e343c719e454a"
+        "url": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-sha2v.png"
       },
       {
         "type": "OfferImageWide",
-        "url": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5"
+        "url": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png"
       },
       {
         "type": "DieselStoreFrontWide",
-        "url": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5"
+        "url": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png"
       },
       {
         "type": "VaultClosed",
@@ -91,7 +91,7 @@
         "voucherDiscount": 0
       }
     },
-    "productSlug": "my-time-at-sandrock",
+    "productSlug": "plateup-a99631",
     "promotions": {
       "promotionalOffers": [
         {
@@ -101,8 +101,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-18T16:00:00.000Z",
-              "startDate": "2026-12-17T16:00:00.000Z"
+              "endDate": "2026-12-19T16:00:00.000Z",
+              "startDate": "2026-12-18T16:00:00.000Z"
             }
           ]
         }
@@ -115,10 +115,10 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "My Time at Sandrock",
+    "title": "PlateUp!",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame2-2026",
-    "viewableDate": "2026-12-10T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame3-2026",
+    "viewableDate": "2026-12-17T15:15:00.000Z"
   },
   {
     "catalogNs": {
@@ -156,11 +156,11 @@
         "value": "[]"
       }
     ],
-    "description": "Mystery Game 3 - Holiday Sale 2026",
+    "description": "Mystery Game 4 - Holiday Sale 2026",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-17T16:48:58.221134+00:00",
-    "id": "7b086ec5e2da42aa95a0197c4bea79e2",
+    "firstSeenDate": "2026-12-18T17:26:25.684088+00:00",
+    "id": "72467132b3e742c79481a79eaf6c9acc",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -223,8 +223,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-19T16:00:00.000Z",
-              "startDate": "2026-12-18T16:00:00.000Z"
+              "endDate": "2026-12-20T16:00:00.000Z",
+              "startDate": "2026-12-19T16:00:00.000Z"
             }
           ]
         }
@@ -236,9 +236,9 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Mystery Game 3 - Holiday Sale 2026",
+    "title": "Mystery Game 4 - Holiday Sale 2026",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame3-2026",
-    "viewableDate": "2026-12-17T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame4-2026",
+    "viewableDate": "2026-12-18T15:15:00.000Z"
   }
 ]
