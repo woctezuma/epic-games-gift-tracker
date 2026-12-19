@@ -6,11 +6,17 @@ This repository contains Python code to track upcoming gift wrappings on the Epi
 
 ## Requirements
 
--   Install the latest version of [Python 3.X][python-download-url].
+-   Install [Python 3.9 or newer][python-download-url].
 -   Install the required packages:
 
 ```bash
 pip install -r requirements.txt
+```
+
+For development, install the pinned lint, type-checking, and coverage tools:
+
+```bash
+pip install -r requirements-dev.txt
 ```
 
 ## Usage
@@ -29,12 +35,24 @@ Run:
 python -m unittest discover -s tests -v
 ```
 
+Run with a coverage report:
+```bash
+coverage run -m unittest discover -s tests -v
+coverage report
+```
+
 ## Lint
 
 Run:
 ```bash
-pip install ruff
 ruff check .
+```
+
+## Type check
+
+Run:
+```bash
+mypy
 ```
 
 ## References

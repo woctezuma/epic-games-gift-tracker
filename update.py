@@ -8,7 +8,7 @@ from src.gift_utils import (
 from src.management_utils import smart_merge_of_gifts
 
 
-def main():
+def main() -> None:
     previous_gifts = load_gifts()
 
     gifts = sort_gifts(download_gifts())
