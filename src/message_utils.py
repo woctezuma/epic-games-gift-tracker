@@ -1,9 +1,13 @@
+from __future__ import annotations
+
+from typing import Any
+
 from src.formatting_utils import concatenate_items, concatenate_values
 from src.parse_gift import parse_custom_attributes, parse_key_images, parse_meta_data
 from src.webhook_utils import to_discord_header
 
 
-def to_message(gift, webhook_keyword=None):
+def to_message(gift: dict[str, Any], webhook_keyword: str | None = None) -> str:
     header = to_discord_header(webhook_keyword)
 
     meta_data = parse_meta_data(gift)

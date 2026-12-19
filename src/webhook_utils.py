@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 WEBHOOK_KEYWORD_NEW = "new"
 WEBHOOK_KEYWORD_FREE = "free"
 WEBHOOK_KEYWORD_TROPHY = "trophy"
@@ -10,7 +12,7 @@ DISCORD_GIFT_HEADER = "🎁👀"
 DISCORD_WRAPPING_HEADER = "🎁🧠"
 
 
-def to_discord_header(webhook_keyword):
+def to_discord_header(webhook_keyword: str | None) -> str:
     if webhook_keyword == WEBHOOK_KEYWORD_FREE:
         discord_header = DISCORD_FREE_HEADER
     elif webhook_keyword == WEBHOOK_KEYWORD_NEW:
