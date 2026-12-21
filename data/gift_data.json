@@ -32,14 +32,14 @@
       },
       {
         "key": "com.epicgames.app.productSlug",
-        "value": "graveyard-keeper-fa5116"
+        "value": "demonic-mahjong-b2778d"
       }
     ],
-    "description": "Graveyard Keeper",
+    "description": "Demonic Mahjong",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-20T15:24:08.653398+00:00",
-    "id": "81a75596086e4f83892d91474be74590",
+    "firstSeenDate": "2026-12-21T18:08:13.911416+00:00",
+    "id": "74af9838712c44f7a8c3fd70a42b8acb",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -50,15 +50,15 @@
     "keyImages": [
       {
         "type": "OfferImageTall",
-        "url": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-hmbzj.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-j76ge.png"
       },
       {
         "type": "OfferImageWide",
-        "url": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png"
       },
       {
         "type": "DieselStoreFrontWide",
-        "url": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png"
       },
       {
         "type": "VaultClosed",
@@ -91,7 +91,7 @@
         "voucherDiscount": 0
       }
     },
-    "productSlug": "graveyard-keeper-fa5116",
+    "productSlug": "demonic-mahjong-b2778d",
     "promotions": {
       "promotionalOffers": [
         {
@@ -101,8 +101,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-21T16:00:00.000Z",
-              "startDate": "2026-12-20T16:00:00.000Z"
+              "endDate": "2026-12-22T16:00:00.000Z",
+              "startDate": "2026-12-21T16:00:00.000Z"
             }
           ]
         }
@@ -115,10 +115,10 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Graveyard Keeper",
+    "title": "Demonic Mahjong",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame5-2026",
-    "viewableDate": "2026-12-19T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame6-2026",
+    "viewableDate": "2026-12-20T15:15:00.000Z"
   },
   {
     "catalogNs": {
@@ -156,11 +156,11 @@
         "value": "[]"
       }
     ],
-    "description": "Mystery Game 6 - Holiday Sale 2026",
+    "description": "Mystery Game 7 - Holiday Sale 2026",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-20T15:24:08.653398+00:00",
-    "id": "74af9838712c44f7a8c3fd70a42b8acb",
+    "firstSeenDate": "2026-12-21T18:08:13.911416+00:00",
+    "id": "b2472cbf4aba450cb3b11381e23636a8",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -223,8 +223,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-22T16:00:00.000Z",
-              "startDate": "2026-12-21T16:00:00.000Z"
+              "endDate": "2026-12-23T16:00:00.000Z",
+              "startDate": "2026-12-22T16:00:00.000Z"
             }
           ]
         }
@@ -236,9 +236,9 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Mystery Game 6 - Holiday Sale 2026",
+    "title": "Mystery Game 7 - Holiday Sale 2026",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame6-2026",
-    "viewableDate": "2026-12-20T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame7-2026",
+    "viewableDate": "2026-12-21T15:15:00.000Z"
   }
 ]
