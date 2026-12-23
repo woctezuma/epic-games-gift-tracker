@@ -32,14 +32,14 @@
       },
       {
         "key": "com.epicgames.app.productSlug",
-        "value": "dungeon-clawler-e9f16f"
+        "value": "fortune-seller-218103"
       }
     ],
-    "description": "Dungeon Clawler",
+    "description": "Fortune Seller",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-22T16:04:53.206159+00:00",
-    "id": "b2472cbf4aba450cb3b11381e23636a8",
+    "firstSeenDate": "2026-12-23T18:07:30.368885+00:00",
+    "id": "86cc1add6fcb4338a3507126ecb8c12b",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -50,15 +50,15 @@
     "keyImages": [
       {
         "type": "OfferImageTall",
-        "url": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-15ivd.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-jyflw.jpg"
       },
       {
         "type": "OfferImageWide",
-        "url": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg"
       },
       {
         "type": "DieselStoreFrontWide",
-        "url": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg"
       },
       {
         "type": "VaultClosed",
@@ -91,7 +91,7 @@
         "voucherDiscount": 0
       }
     },
-    "productSlug": "dungeon-clawler-e9f16f",
+    "productSlug": "fortune-seller-218103",
     "promotions": {
       "promotionalOffers": [
         {
@@ -101,8 +101,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-23T16:00:00.000Z",
-              "startDate": "2026-12-22T16:00:00.000Z"
+              "endDate": "2026-12-24T16:00:00.000Z",
+              "startDate": "2026-12-23T16:00:00.000Z"
             }
           ]
         }
@@ -115,10 +115,10 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Dungeon Clawler",
+    "title": "Fortune Seller",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame7-2026",
-    "viewableDate": "2026-12-21T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame8-2026",
+    "viewableDate": "2026-12-22T15:15:00.000Z"
   },
   {
     "catalogNs": {
@@ -156,11 +156,11 @@
         "value": "[]"
       }
     ],
-    "description": "Mystery Game 8 - Holiday Sale 2026",
+    "description": "Mystery Game 9 - Holiday Sale 2026",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-22T16:04:53.206159+00:00",
-    "id": "86cc1add6fcb4338a3507126ecb8c12b",
+    "firstSeenDate": "2026-12-23T18:07:30.368885+00:00",
+    "id": "b515df1279a240a493e3841f3e6a0dc3",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -223,8 +223,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-24T16:00:00.000Z",
-              "startDate": "2026-12-23T16:00:00.000Z"
+              "endDate": "2026-12-25T16:00:00.000Z",
+              "startDate": "2026-12-24T16:00:00.000Z"
             }
           ]
         }
@@ -236,9 +236,9 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Mystery Game 8 - Holiday Sale 2026",
+    "title": "Mystery Game 9 - Holiday Sale 2026",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame8-2026",
-    "viewableDate": "2026-12-22T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame9-2026",
+    "viewableDate": "2026-12-23T15:15:00.000Z"
   }
 ]
