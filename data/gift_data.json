@@ -32,14 +32,14 @@
       },
       {
         "key": "com.epicgames.app.productSlug",
-        "value": "deathloop"
+        "value": "unbeatable-e0ea49"
       }
     ],
-    "description": "DEATHLOOP",
+    "description": "UNBEATABLE",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-25T17:54:26.328821+00:00",
-    "id": "b147a2be906141109b85a94b5a8d54e0",
+    "firstSeenDate": "2026-12-26T16:36:43.987442+00:00",
+    "id": "a8e2ea044b3940f5ac72d4a6b287f3b4",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -50,15 +50,15 @@
     "keyImages": [
       {
         "type": "OfferImageTall",
-        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S2_1200x1600-d062aa01760072626d27af24af05db77"
+        "url": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1engi.jpg"
       },
       {
         "type": "OfferImageWide",
-        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93"
+        "url": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg"
       },
       {
         "type": "DieselStoreFrontWide",
-        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93"
+        "url": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg"
       },
       {
         "type": "VaultClosed",
@@ -91,7 +91,7 @@
         "voucherDiscount": 0
       }
     },
-    "productSlug": "deathloop",
+    "productSlug": "unbeatable-e0ea49",
     "promotions": {
       "promotionalOffers": [
         {
@@ -101,8 +101,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-26T16:00:00.000Z",
-              "startDate": "2026-12-25T16:00:00.000Z"
+              "endDate": "2026-12-27T16:00:00.000Z",
+              "startDate": "2026-12-26T16:00:00.000Z"
             }
           ]
         }
@@ -115,10 +115,10 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "DEATHLOOP",
+    "title": "UNBEATABLE",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame10-2026",
-    "viewableDate": "2026-12-24T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame11-2026",
+    "viewableDate": "2026-12-25T15:15:00.000Z"
   },
   {
     "catalogNs": {
@@ -156,11 +156,11 @@
         "value": "[]"
       }
     ],
-    "description": "Mystery Game 11 - Holiday Sale 2026",
+    "description": "Mystery Game 12 - Holiday Sale 2026",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-25T17:54:26.328821+00:00",
-    "id": "a8e2ea044b3940f5ac72d4a6b287f3b4",
+    "firstSeenDate": "2026-12-26T16:36:43.987442+00:00",
+    "id": "c44e9c5a41fd409baca8acb28887ecd8",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -223,8 +223,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-27T16:00:00.000Z",
-              "startDate": "2026-12-26T16:00:00.000Z"
+              "endDate": "2026-12-28T16:00:00.000Z",
+              "startDate": "2026-12-27T16:00:00.000Z"
             }
           ]
         }
@@ -236,9 +236,9 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Mystery Game 11 - Holiday Sale 2026",
+    "title": "Mystery Game 12 - Holiday Sale 2026",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame11-2026",
-    "viewableDate": "2026-12-25T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame12-2026",
+    "viewableDate": "2026-12-26T15:15:00.000Z"
   }
 ]
