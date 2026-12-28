@@ -32,14 +32,14 @@
       },
       {
         "key": "com.epicgames.app.productSlug",
-        "value": "monument-valley-3-e8f642"
+        "value": "alien-isolation"
       }
     ],
-    "description": "Monument Valley 3",
+    "description": "Alien: Isolation",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-27T15:35:10.677069+00:00",
-    "id": "c44e9c5a41fd409baca8acb28887ecd8",
+    "firstSeenDate": "2026-12-28T21:03:37.016061+00:00",
+    "id": "a531d855e14041518358f2d1f743adde",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -50,15 +50,15 @@
     "keyImages": [
       {
         "type": "OfferImageTall",
-        "url": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-192ie.png"
+        "url": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S6-1200x1600-af00adc8f67a7c6138cce183ac1e9503.jpg"
       },
       {
         "type": "OfferImageWide",
-        "url": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png"
+        "url": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg"
       },
       {
         "type": "DieselStoreFrontWide",
-        "url": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png"
+        "url": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg"
       },
       {
         "type": "VaultClosed",
@@ -91,7 +91,7 @@
         "voucherDiscount": 0
       }
     },
-    "productSlug": "monument-valley-3-e8f642",
+    "productSlug": "alien-isolation",
     "promotions": {
       "promotionalOffers": [
         {
@@ -101,8 +101,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-28T16:00:00.000Z",
-              "startDate": "2026-12-27T16:00:00.000Z"
+              "endDate": "2026-12-29T16:00:00.000Z",
+              "startDate": "2026-12-28T16:00:00.000Z"
             }
           ]
         }
@@ -115,10 +115,10 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Monument Valley 3",
+    "title": "Alien: Isolation",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame12-2026",
-    "viewableDate": "2026-12-26T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame13-2026",
+    "viewableDate": "2026-12-27T15:15:00.000Z"
   },
   {
     "catalogNs": {
@@ -156,11 +156,11 @@
         "value": "[]"
       }
     ],
-    "description": "Mystery Game 13 - Holiday Sale 2026",
+    "description": "Mystery Game 14 - Holiday Sale 2026",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-27T15:35:10.677069+00:00",
-    "id": "a531d855e14041518358f2d1f743adde",
+    "firstSeenDate": "2026-12-28T21:03:37.016061+00:00",
+    "id": "6530149f2d574e2a923fe059027e1473",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -223,8 +223,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-29T16:00:00.000Z",
-              "startDate": "2026-12-28T16:00:00.000Z"
+              "endDate": "2026-12-30T16:00:00.000Z",
+              "startDate": "2026-12-29T16:00:00.000Z"
             }
           ]
         }
@@ -236,9 +236,9 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Mystery Game 13 - Holiday Sale 2026",
+    "title": "Mystery Game 14 - Holiday Sale 2026",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame13-2026",
-    "viewableDate": "2026-12-27T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame14-2026",
+    "viewableDate": "2026-12-28T15:15:00.000Z"
   }
 ]
