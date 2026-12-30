@@ -32,14 +32,14 @@
       },
       {
         "key": "com.epicgames.app.productSlug",
-        "value": "the-survivalists-a43bfc"
+        "value": "another-crabs-treasure-643c46"
       }
     ],
-    "description": "The Survivalists",
+    "description": "Another Crab's Treasure",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-29T19:39:11.631035+00:00",
-    "id": "6530149f2d574e2a923fe059027e1473",
+    "firstSeenDate": "2026-12-30T19:05:28.850385+00:00",
+    "id": "59e442a7230d4f5ea04d51c79d4eda1e",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -50,15 +50,15 @@
     "keyImages": [
       {
         "type": "OfferImageTall",
-        "url": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-hn0bd.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-1n70t.jpg"
       },
       {
         "type": "OfferImageWide",
-        "url": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg"
       },
       {
         "type": "DieselStoreFrontWide",
-        "url": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png"
+        "url": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg"
       },
       {
         "type": "VaultClosed",
@@ -91,7 +91,7 @@
         "voucherDiscount": 0
       }
     },
-    "productSlug": "the-survivalists-a43bfc",
+    "productSlug": "another-crabs-treasure-643c46",
     "promotions": {
       "promotionalOffers": [
         {
@@ -101,8 +101,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-30T16:00:00.000Z",
-              "startDate": "2026-12-29T16:00:00.000Z"
+              "endDate": "2026-12-31T16:00:00.000Z",
+              "startDate": "2026-12-30T16:00:00.000Z"
             }
           ]
         }
@@ -115,10 +115,10 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "The Survivalists",
+    "title": "Another Crab's Treasure",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame14-2026",
-    "viewableDate": "2026-12-28T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame15-2026",
+    "viewableDate": "2026-12-29T15:15:00.000Z"
   },
   {
     "catalogNs": {
@@ -156,11 +156,11 @@
         "value": "[]"
       }
     ],
-    "description": "Mystery Game 15 - Holiday Sale 2026",
+    "description": "Mystery Game 16 - Holiday Sale 2026",
     "effectiveDate": "2060-12-08T16:00:00.000Z",
     "expiryDate": null,
-    "firstSeenDate": "2026-12-29T19:39:11.631035+00:00",
-    "id": "59e442a7230d4f5ea04d51c79d4eda1e",
+    "firstSeenDate": "2026-12-30T19:05:28.850385+00:00",
+    "id": "bc46e442de0b4d2aaf317a947e1c0ce1",
     "isCodeRedemptionOnly": true,
     "items": [
       {
@@ -223,8 +223,8 @@
                 "discountPercentage": 0,
                 "discountType": "PERCENTAGE"
               },
-              "endDate": "2026-12-31T16:00:00.000Z",
-              "startDate": "2026-12-30T16:00:00.000Z"
+              "endDate": "2027-01-07T16:00:00.000Z",
+              "startDate": "2026-12-31T16:00:00.000Z"
             }
           ]
         }
@@ -236,9 +236,9 @@
     },
     "status": "ACTIVE",
     "tags": [],
-    "title": "Mystery Game 15 - Holiday Sale 2026",
+    "title": "Mystery Game 16 - Holiday Sale 2026",
     "url": null,
-    "urlSlug": "holidaysale-mysterygame15-2026",
-    "viewableDate": "2026-12-29T15:15:00.000Z"
+    "urlSlug": "holidaysale-mysterygame16-2026",
+    "viewableDate": "2026-12-30T15:15:00.000Z"
   }
 ]
